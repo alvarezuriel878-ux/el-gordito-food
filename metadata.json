@@ -1,0 +1,6 @@
+{
+  "name": "El Gordito Food — Menú Digital",
+  "description": "Menú online interactivo de El Gordito Food en Nandaime con carrito de compras, cálculo automático de delivery y pedidos directos por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
